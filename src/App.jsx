@@ -15,8 +15,8 @@ function App() {
 
       {/* Logo */}
       <div className="text-2xl font-medium mb-12 tracking-tight">
-        <span className="text-[#e2b714] text-4xl">Pirates</span>
-        <span className="text-[#646669] text-4xl">type</span>
+        <span className="text-[#e2b714] text-4xl font-bold">Pirates</span>
+        <span className="text-[#646669] text-4xl font-bold" >type</span>
       </div>
 
       <div className="w-full max-w-3xl">
